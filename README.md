@@ -2,6 +2,8 @@
 
 An intelligent movie recommendation system that analyzes your Trakt.tv watch history and generates personalized movie lists using AI. The system automatically updates your recommendations nightly and creates curated lists of 20 movies based on your viewing patterns.
 
+![Trakt AI List Generator Screenshot](https://github.com/aayushrautela/trakt-ai-recommendation-engine/blob/1fbf55d201ba0aeb12283646e3d939ab66d5aaa8/Screenshot%20From%202025-11-04%2020-11-57.png?raw=true)
+
 ## Features
 
 - **🤖 AI-Powered Recommendations**: Uses Google's Gemini AI to analyze your watch history and suggest similar and slightly different content
